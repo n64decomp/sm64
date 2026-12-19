@@ -1,0 +1,24 @@
+# ROMs and ROM-derived data are never committed (users bring their own ROM).
+*.z64
+*.n64
+*.v64
+*.rom
+baserom.*
+
+# Recompiler output (generated from the user's ROM / decomp ELF)
+RecompiledFuncs/
+RecompiledPatches/
+rsp/*.cpp
+
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+compile_commands.json
+.cache/
