@@ -172,7 +172,7 @@
 #define TEXT_HEADSET _("HEADSET")
 
 // Misc Menu Text
-#define TEXT_SAVED_DATA_EXISTS _("SAVED DATA EXITS") // Misspell
+#define TEXT_SAVED_DATA_EXISTS _("SAVED DATA EXISTS") // Misspell
 #define TEXT_NO_SAVED_DATA_EXISTS _("NO SAVED DATA EXISTS")
 
 // Inside a Menu
